@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <title>KIDSPORT - Program</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    .page-hero {
+      min-height: 40vh;
+      display: flex;
+      align-items: flex-end;
+      padding: 6rem 3rem 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 8vw, 8rem);
+      line-height: 0.95;
+      letter-spacing: 2px;
+    }
+    .page-hero h1 .outline {
+      -webkit-text-stroke: 1.5px var(--white);
+      color: transparent;
+    }
+    .section {
+      padding: 5rem 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 1.5rem;
+    }
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+    .program-card {
+      background: var(--bg);
+      padding: 2.5rem;
+      cursor: pointer;
+    }
+    .program-card .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 0.3rem 0.8rem;
+      border: 1px solid var(--lime);
+      color: var(--lime);
+      border-radius: 20px;
+      margin-bottom: 1.5rem;
+    }
+    .program-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      letter-spacing: 1px;
+      margin-bottom: 1rem;
+    }
+    .program-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 2rem;
+    }
+    .program-card .detail-list {
+      list-style: none;
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+    }
+    .program-card .detail-list li {
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding: 0.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+    }
+    .program-card .detail-list li span:last-child {
+      color: var(--white);
+      font-weight: 500;
+    }
+    .filter-row {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.5rem 1.2rem;
+      border-radius: 20px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+    .cta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 3rem;
+      background: #111;
+    }
+    .cta-bar h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(1.8rem, 3vw, 3rem);
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+      <nav>
+    <div class="logo"><a href="index.html" style="color:white;text-decoration:none;">KIDSPORT</a></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang-kami.html">Tentang Kami</a></li>
+      <li><a href="program.html">Program</a></li>
+      <li><a href="pelatihan.html">Pelatihan</a></li>
+      <li><a href="acara.html">Acara</a></li>
+    </ul>
+    <a href="" style="text-decoration:none;"><button class="btn-nav">Book Now</button></a>
+  </nav>
+
+  <main>
+    <div class="page-hero">
+      <h1>PROGRAM<br/><span class="outline">UNGGULAN</span></h1>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Pilih Program</p>
+      <div class="filter-row">
+        <button class="filter-btn active">Semua</button>
+        <button class="filter-btn">Anak (6-12)</button>
+        <button class="filter-btn">Remaja (13-17)</button>
+        <button class="filter-btn">Dewasa</button>
+        <button class="filter-btn">Elite</button>
+      </div>
+
+      <div class="program-grid">
+        <div class="program-card">
+          <span class="tag">Anak · Dasar</span>
+          <h3>JUNIOR STARTER</h3>
+          <p>Program pengenalan olahraga untuk anak usia 6-12 tahun. Fokus pada koordinasi, keseimbangan, dan kecintaan terhadap olahraga.</p>
+          <ul class="detail-list">
+            <li><span>Usia</span><span>6 – 12 Tahun</span></li>
+            <li><span>Durasi</span><span>60 Menit</span></li>
+            <li><span>Jadwal</span><span>3x / Minggu</span></li>
+            <li><span>Kapasitas</span><span>12 Atlet</span></li>
+          </ul>
+        </div>
+
+        <div class="program-card">
+          <span class="tag">Remaja · Menengah</span>
+          <h3>TEEN ATHLETE</h3>
+          <p>Dirancang untuk remaja yang ingin serius menekuni olahraga dengan program latihan terstruktur dan komprehensif.</p>
+          <ul class="detail-list">
+            <li><span>Usia</span><span>13 – 17 Tahun</span></li>
+            <li><span>Durasi</span><span>90 Menit</span></li>
+            <li><span>Jadwal</span><span>4x / Minggu</span></li>
+            <li><span>Kapasitas</span><span>10 Atlet</span></li>
+          </ul>
+        </div>
+
+        <div class="program-card">
+          <span class="tag">Elite · Advanced</span>
+          <h3>PRO TRACK</h3>
+          <p>Program intensif untuk atlet berbakat yang berambisi bersaing di level nasional dan internasional.</p>
+          <ul class="detail-list">
+            <li><span>Usia</span><span>14+ Tahun</span></li>
+            <li><span>Durasi</span><span>120 Menit</span></li>
+            <li><span>Jadwal</span><span>5x / Minggu</span></li>
+            <li><span>Kapasitas</span><span>8 Atlet</span></li>
+          </ul>
+        </div>
+
+        <div class="program-card">
+          <span class="tag">Dewasa · Fitness</span>
+          <h3>ADULT FITNESS</h3>
+          <p>Program kebugaran untuk orang dewasa dengan pendekatan olahraga profesional dan metode latihan terkini.</p>
+          <ul class="detail-list">
+            <li><span>Usia</span><span>18+ Tahun</span></li>
+            <li><span>Durasi</span><span>75 Menit</span></li>
+            <li><span>Jadwal</span><span>3x / Minggu</span></li>
+            <li><span>Kapasitas</span><span>15 Atlet</span></li>
+          </ul>
+        </div>
+
+        <div class="program-card">
+          <span class="tag">Semua Usia · Fun</span>
+          <h3>WEEKEND CAMP</h3>
+          <p>Program akhir pekan yang menyenangkan untuk semua usia. Kombinasi olahraga, permainan, dan team building.</p>
+          <ul class="detail-list">
+            <li><span>Usia</span><span>Semua Usia</span></li>
+            <li><span>Durasi</span><span>Half Day</span></li>
+            <li><span>Jadwal</span><span>Sabtu & Minggu</span></li>
+            <li><span>Kapasitas</span><span>20 Atlet</span></li>
+          </ul>
+        </div>
+
+        <div class="program-card">
+          <span class="tag">Private · 1-on-1</span>
+          <h3>PERSONAL COACH</h3>
+          <p>Sesi latihan privat one-on-one dengan pelatih pilihan. Program disesuaikan sepenuhnya dengan kebutuhan dan tujuanmu.</p>
+          <ul class="detail-list">
+            <li><span>Usia</span><span>Semua Usia</span></li>
+            <li><span>Durasi</span><span>Fleksibel</span></li>
+            <li><span>Jadwal</span><span>Sesuai Request</span></li>
+            <li><span>Kapasitas</span><span>1 Atlet</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-bar">
+      <h2>TIDAK YAKIN PROGRAM MANA?</h2>
+      <button class="tombol">Konsultasi Gratis</button>
+    </div>
+  </main>
+
+</body>
+</html>

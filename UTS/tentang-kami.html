@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <title>KIDSPORT - Tentang Kami</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    .page-hero {
+      min-height: 40vh;
+      display: flex;
+      align-items: flex-end;
+      padding: 6rem 3rem 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 8vw, 8rem);
+      line-height: 0.95;
+      letter-spacing: 2px;
+    }
+    .page-hero h1 .outline {
+      -webkit-text-stroke: 1.5px var(--white);
+      color: transparent;
+    }
+    .section {
+      padding: 5rem 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 1.5rem;
+    }
+    .section-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .section-grid h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.5rem, 4vw, 4rem);
+      line-height: 1;
+      letter-spacing: 1px;
+      margin-bottom: 1.5rem;
+    }
+    .section-grid p {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+    .nilai-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+    .nilai-card {
+      border: 1px solid var(--border);
+      padding: 2rem;
+      border-radius: 4px;
+    }
+    .nilai-number {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3rem;
+      color: var(--lime);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    .nilai-card h3 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+    }
+    .nilai-card p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .tim-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+    .tim-card img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      filter: grayscale(30%);
+      display: block;
+      margin-bottom: 1rem;
+    }
+    .tim-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.3rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.25rem;
+    }
+    .tim-card span {
+      font-size: 0.78rem;
+      color: var(--lime);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    .misi-list {
+      list-style: none;
+      margin-top: 2rem;
+    }
+    .misi-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.25rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .misi-list li .num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.5rem;
+      color: var(--lime);
+      min-width: 36px;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+
+      <nav>
+    <div class="logo"><a href="index.html" style="color:white;text-decoration:none;">KIDSPORT</a></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang-kami.html">Tentang Kami</a></li>
+      <li><a href="program.html">Program</a></li>
+      <li><a href="pelatihan.html">Pelatihan</a></li>
+      <li><a href="acara.html">Acara</a></li>
+    </ul>
+    <a href="" style="text-decoration:none;"><button class="btn-nav">Book Now</button></a>
+  </nav>
+
+  <main>
+    <div class="page-hero">
+      <h1>TENTANG<br/><span class="outline">KIDSPORT</span></h1>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Cerita Kami</p>
+      <div class="section-grid">
+        <div>
+          <h2>MEMBANGUN GENERASI ATLET MASA DEPAN</h2>
+          <p>KIDSPORT lahir dari mimpi sederhana: setiap anak berhak mendapatkan pembinaan olahraga terbaik. Sejak berdiri, kami telah membantu ratusan atlet muda menemukan potensi terbaik mereka.</p>
+          <p>Dengan fasilitas premium dan pelatih berpengalaman, kami menciptakan lingkungan yang mendorong setiap atlet untuk berkembang, bukan hanya secara fisik, tetapi juga mental dan karakter.</p>
+        </div>
+        <div>
+          <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Tim KIDSPORT" style="width:100%; height:400px; object-fit:cover; filter:grayscale(20%);"/>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Nilai Kami</p>
+      <div class="nilai-grid">
+        <div class="nilai-card">
+          <span class="nilai-number">01</span>
+          <h3>Disiplin</h3>
+          <p>Kami menanamkan nilai disiplin sejak dini. Setiap sesi latihan dirancang untuk membangun kebiasaan dan pola pikir juara.</p>
+        </div>
+        <div class="nilai-card">
+          <span class="nilai-number">02</span>
+          <h3>Keunggulan</h3>
+          <p>Standar kami tinggi karena kami percaya setiap anak mampu mencapai yang terbaik dengan bimbingan yang tepat.</p>
+        </div>
+        <div class="nilai-card">
+          <span class="nilai-number">03</span>
+          <h3>Komunitas</h3>
+          <p>Olahraga adalah tentang kebersamaan. Kami membangun komunitas yang saling mendukung dan menginspirasi satu sama lain.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Misi Kami</p>
+      <div class="section-grid">
+        <div>
+          <h2>APA YANG KAMI PERJUANGKAN</h2>
+        </div>
+        <div>
+          <ul class="misi-list">
+            <li><span class="num">01</span>Menyediakan fasilitas olahraga berkelas dunia yang dapat diakses oleh semua kalangan.</li>
+            <li><span class="num">02</span>Menghadirkan pelatih profesional bersertifikat nasional dan internasional.</li>
+            <li><span class="num">03</span>Mendorong partisipasi aktif anak dalam olahraga sejak usia dini.</li>
+            <li><span class="num">04</span>Mencetak atlet berprestasi yang mampu bersaing di level nasional dan internasional.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Tim Kami</p>
+      <div class="tim-grid">
+        <div class="tim-card">
+          <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Pelatih"/>
+          <h3>BUDI SANTOSO</h3>
+          <span>Head Coach</span>
+        </div>
+        <div class="tim-card">
+          <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Pelatih"/>
+          <h3>RINA WIJAYA</h3>
+          <span>Strength Coach</span>
+        </div>
+        <div class="tim-card">
+          <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Pelatih"/>
+          <h3>DIAN PRATAMA</h3>
+          <span>Youth Coach</span>
+        </div>
+        <div class="tim-card">
+          <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Pelatih"/>
+          <h3>SARI DEWI</h3>
+          <span>Nutrition Expert</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

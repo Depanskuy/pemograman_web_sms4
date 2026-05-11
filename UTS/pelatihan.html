@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <title>KIDSPORT - Pelatihan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    .page-hero {
+      min-height: 40vh;
+      display: flex;
+      align-items: flex-end;
+      padding: 6rem 3rem 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 8vw, 8rem);
+      line-height: 0.95;
+      letter-spacing: 2px;
+    }
+    .page-hero h1 .outline {
+      -webkit-text-stroke: 1.5px var(--white);
+      color: transparent;
+    }
+    .section {
+      padding: 5rem 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 1.5rem;
+    }
+    .jadwal-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 2rem;
+    }
+    .jadwal-table th {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      padding: 1rem 1.5rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    .jadwal-table td {
+      padding: 1.2rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+      vertical-align: middle;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 0.25rem 0.7rem;
+      border-radius: 20px;
+    }
+    .badge-lime { background: var(--lime); color: #0d0d0d; }
+    .badge-outline { border: 1px solid var(--border); color: var(--muted); }
+    .fasilitas-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+    .fasilitas-item {
+      background: var(--bg);
+      padding: 2rem;
+      text-align: center;
+    }
+    .fasilitas-item .icon {
+      font-size: 2rem;
+      display: block;
+      margin-bottom: 1rem;
+    }
+    .fasilitas-item h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+    }
+    .fasilitas-item p {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .metode-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+    .metode-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.5rem;
+      align-items: start;
+      padding: 2rem;
+      border: 1px solid var(--border);
+    }
+    .metode-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      color: var(--lime);
+      line-height: 1;
+    }
+    .metode-item h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.3rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+    }
+    .metode-item p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+
+      <nav>
+    <div class="logo"><a href="index.html" style="color:white;text-decoration:none;">KIDSPORT</a></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang-kami.html">Tentang Kami</a></li>
+      <li><a href="program.html">Program</a></li>
+      <li><a href="pelatihan.html">Pelatihan</a></li>
+      <li><a href="acara.html">Acara</a></li>
+    </ul>
+    <a href="" style="text-decoration:none;"><button class="btn-nav">Book Now</button></a>
+  </nav>
+
+  <main>
+    <div class="page-hero">
+      <h1>SISTEM<br/><span class="outline">PELATIHAN</span></h1>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Jadwal Latihan</p>
+      <table class="jadwal-table">
+        <thead>
+          <tr>
+            <th>Hari</th>
+            <th>Waktu</th>
+            <th>Program</th>
+            <th>Pelatih</th>
+            <th>Lokasi</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Senin</td>
+            <td>07:00 – 08:30</td>
+            <td>Junior Starter</td>
+            <td>Coach Budi</td>
+            <td>Lapangan A</td>
+            <td><span class="badge badge-lime">Tersedia</span></td>
+          </tr>
+          <tr>
+            <td>Senin</td>
+            <td>15:00 – 17:00</td>
+            <td>Teen Athlete</td>
+            <td>Coach Rina</td>
+            <td>Lapangan B</td>
+            <td><span class="badge badge-lime">Tersedia</span></td>
+          </tr>
+          <tr>
+            <td>Selasa</td>
+            <td>07:00 – 09:00</td>
+            <td>Pro Track</td>
+            <td>Coach Budi</td>
+            <td>Lapangan A</td>
+            <td><span class="badge badge-outline">Penuh</span></td>
+          </tr>
+          <tr>
+            <td>Rabu</td>
+            <td>08:00 – 09:15</td>
+            <td>Adult Fitness</td>
+            <td>Coach Dian</td>
+            <td>Gym Indoor</td>
+            <td><span class="badge badge-lime">Tersedia</span></td>
+          </tr>
+          <tr>
+            <td>Kamis</td>
+            <td>15:00 – 17:00</td>
+            <td>Teen Athlete</td>
+            <td>Coach Sari</td>
+            <td>Lapangan B</td>
+            <td><span class="badge badge-lime">Tersedia</span></td>
+          </tr>
+          <tr>
+            <td>Jumat</td>
+            <td>07:00 – 09:00</td>
+            <td>Pro Track</td>
+            <td>Coach Budi</td>
+            <td>Lapangan A</td>
+            <td><span class="badge badge-lime">Tersedia</span></td>
+          </tr>
+          <tr>
+            <td>Sabtu</td>
+            <td>08:00 12:00</td>
+            <td>Weekend Camp</td>
+            <td>All Coaches</td>
+            <td>Semua Area</td>
+            <td><span class="badge badge-lime">Tersedia</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Metode Latihan</p>
+      <div class="metode-grid">
+        <div class="metode-item">
+          <span class="metode-num">01</span>
+          <div>
+            <h3>PERIODISASI LATIHAN</h3>
+            <p>Program latihan kami menggunakan sistem periodisasi ilmiah yang membagi siklus latihan menjadi fase persiapan, kompetisi, dan pemulihan untuk hasil optimal.</p>
+          </div>
+        </div>
+        <div class="metode-item">
+          <span class="metode-num">02</span>
+          <div>
+            <h3>ANALISIS PERFORMA</h3>
+            <p>Setiap atlet mendapatkan analisis performa berkala menggunakan teknologi terkini untuk mengidentifikasi kekuatan dan area yang perlu ditingkatkan.</p>
+          </div>
+        </div>
+        <div class="metode-item">
+          <span class="metode-num">03</span>
+          <div>
+            <h3>STRENGTH & CONDITIONING</h3>
+            <p>Latihan fisik terstruktur yang mencakup kekuatan, kecepatan, daya tahan, dan fleksibilitas disesuaikan dengan usia dan level atlet.</p>
+          </div>
+        </div>
+        <div class="metode-item">
+          <span class="metode-num">04</span>
+          <div>
+            <h3>MENTAL COACHING</h3>
+            <p>Aspek mental sama pentingnya dengan fisik. Kami mengintegrasikan sports psychology dalam setiap program pelatihan kami.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Fasilitas</p>
+      <div class="fasilitas-grid">
+        <div class="fasilitas-item">
+          <span class="icon">🏟</span>
+          <h3>LAPANGAN OUTDOOR</h3>
+          <p>4 lapangan outdoor berstandar nasional dengan rumput sintetis premium.</p>
+        </div>
+        <div class="fasilitas-item">
+          <span class="icon">🏋</span>
+          <h3>GYM INDOOR</h3>
+          <p>Gym modern 500m² dengan peralatan strength & conditioning terlengkap.</p>
+        </div>
+        <div class="fasilitas-item">
+          <span class="icon">🏊</span>
+          <h3>KOLAM RENANG</h3>
+          <p>Kolam renang olimpik dengan jalur terpisah untuk latihan dan kompetisi.</p>
+        </div>
+        <div class="fasilitas-item">
+          <span class="icon">🩺</span>
+          <h3>KLINIK MEDIS</h3>
+          <p>Tim medis dan fisioterapis on-site untuk mendukung pemulihan atlet.</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+</body>
+</html>

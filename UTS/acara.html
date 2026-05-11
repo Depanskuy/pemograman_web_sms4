@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <title>KIDSPORT - Acara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    .page-hero {
+      min-height: 40vh;
+      display: flex;
+      align-items: flex-end;
+      padding: 6rem 3rem 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 8vw, 8rem);
+      line-height: 0.95;
+      letter-spacing: 2px;
+    }
+    .page-hero h1 .outline {
+      -webkit-text-stroke: 1.5px var(--white);
+      color: transparent;
+    }
+    .section {
+      padding: 5rem 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 1.5rem;
+    }
+    .acara-featured {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      border: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+    .acara-featured img {
+      width: 100%;
+      height: 100%;
+      min-height: 350px;
+      object-fit: cover;
+      filter: grayscale(20%);
+      display: block;
+    }
+    .acara-featured-info {
+      padding: 3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .acara-featured-info .event-date {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 4rem;
+      color: var(--lime);
+      line-height: 1;
+      margin-bottom: 0.25rem;
+    }
+    .acara-featured-info .event-month {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+    .acara-featured-info h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+    .acara-featured-info p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.8;
+      margin-bottom: 2rem;
+    }
+    .acara-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 2rem;
+    }
+    .acara-row {
+      display: grid;
+      grid-template-columns: 100px 1fr auto;
+      gap: 2rem;
+      align-items: center;
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .acara-row .date-block {
+      text-align: center;
+    }
+    .acara-row .date-block strong {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      color: var(--lime);
+      display: block;
+      line-height: 1;
+    }
+    .acara-row .date-block span {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+    }
+    .acara-row h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.4rem;
+    }
+    .acara-row p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .acara-row .lokasi {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      text-align: right;
+      white-space: nowrap;
+    }
+    .acara-row .lokasi strong {
+      display: block;
+      color: var(--white);
+      font-size: 0.85rem;
+      margin-bottom: 0.5rem;
+    }
+    .btn-daftar {
+      display: inline-block;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--white);
+      padding: 0.5rem 1.2rem;
+      border-radius: 20px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      margin-top: 0.75rem;
+    }
+    .galeri-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: 200px 200px;
+      gap: 1px;
+      background: var(--border);
+      margin-top: 2rem;
+    }
+    .galeri-grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(30%);
+      display: block;
+    }
+    .galeri-grid .span-2 {
+      grid-column: span 2;
+    }
+  </style>
+</head>
+<body>
+
+      <nav>
+    <div class="logo"><a href="index.html" style="color:white;text-decoration:none;">KIDSPORT</a></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang-kami.html">Tentang Kami</a></li>
+      <li><a href="program.html">Program</a></li>
+      <li><a href="pelatihan.html">Pelatihan</a></li>
+      <li><a href="acara.html">Acara</a></li>
+    </ul>
+    <a href="" style="text-decoration:none;"><button class="btn-nav">Book Now</button></a>
+  </nav>
+
+  <main>
+    <div class="page-hero">
+      <h1>ACARA &<br/><span class="outline">KOMPETISI</span></h1>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Acara Unggulan</p>
+      <div class="acara-featured">
+        <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Turnamen Utama"/>
+        <div class="acara-featured-info">
+          <div>
+            <div class="event-date">28</div>
+            <div class="event-month">Juni 2025 · Sabtu</div>
+            <h2>KIDSPORT CHAMPIONSHIP 2025</h2>
+            <p>Turnamen tahunan bergengsi KIDSPORT yang mempertemukan ratusan atlet muda dari seluruh Indonesia. Kompetisi multi-cabang dengan total hadiah senilai Rp 50 juta.</p>
+          </div>
+          <div>
+            <button class="tombol">Daftar Sekarang</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Jadwal Acara 2025</p>
+      <div class="acara-list">
+        <div class="acara-row">
+          <div class="date-block">
+            <strong>15</strong>
+            <span>Mar 2025</span>
+          </div>
+          <div>
+            <h3>OPEN DAY KIDSPORT</h3>
+            <p>Hari terbuka untuk umum. Coba fasilitas dan konsultasi langsung dengan pelatih.</p>
+            <button class="btn-daftar">Daftar</button>
+          </div>
+          <div class="lokasi">
+            <strong>Gratis</strong>
+            KIDSPORT HQ
+          </div>
+        </div>
+
+        <div class="acara-row">
+          <div class="date-block">
+            <strong>02</strong>
+            <span>Apr 2025</span>
+          </div>
+          <div>
+            <h3>JUNIOR SPRINT CUP</h3>
+            <p>Kompetisi lari untuk atlet usia 6-12 tahun. Kategori 50m, 100m, dan estafet.</p>
+            <button class="btn-daftar">Daftar</button>
+          </div>
+          <div class="lokasi">
+            <strong>Rp 75.000</strong>
+            Lapangan A & B
+          </div>
+        </div>
+
+        <div class="acara-row">
+          <div class="date-block">
+            <strong>10</strong>
+            <span>Mei 2025</span>
+          </div>
+          <div>
+            <h3>SEMINAR SPORT SCIENCE</h3>
+            <p>Seminar ilmu olahraga bersama pakar nutrisi dan sports psychologist nasional.</p>
+            <button class="btn-daftar">Daftar</button>
+          </div>
+          <div class="lokasi">
+            <strong>Rp 150.000</strong>
+            Aula KIDSPORT
+          </div>
+        </div>
+
+        <div class="acara-row">
+          <div class="date-block">
+            <strong>28</strong>
+            <span>Jun 2025</span>
+          </div>
+          <div>
+            <h3>KIDSPORT CHAMPIONSHIP 2025</h3>
+            <p>Turnamen tahunan multi-cabang bergengsi dengan peserta dari seluruh Indonesia.</p>
+            <button class="btn-daftar">Daftar</button>
+          </div>
+          <div class="lokasi">
+            <strong>Rp 200.000</strong>
+            Semua Area
+          </div>
+        </div>
+
+        <div class="acara-row">
+          <div class="date-block">
+            <strong>14</strong>
+            <span>Agu 2025</span>
+          </div>
+          <div>
+            <h3>HUT RI SPORT FESTIVAL</h3>
+            <p>Perayaan kemerdekaan dengan berbagai lomba dan pertandingan olahraga tradisional.</p>
+            <button class="btn-daftar">Daftar</button>
+          </div>
+          <div class="lokasi">
+            <strong>Gratis</strong>
+            Lapangan Utama
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Galeri Acara</p>
+      <div class="galeri-grid">
+        <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Galeri" class="span-2"/>
+        <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Galeri"/>
+        <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Galeri"/>
+        <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Galeri"/>
+        <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Galeri"/>
+        <img src="https://i.pinimg.com/1200x/ee/69/ff/ee69ffaad86ecdfe4036fa2b3fb87f5e.jpg" alt="Galeri" class="span-2"/>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
